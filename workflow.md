@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     %% Styles
     classDef main fill:#f2f2f2,stroke:#333,stroke-width:2px,rx:10,ry:10;
@@ -39,3 +40,4 @@ graph TD
     class M1,M2,M3,M4 main;
     class D1,F1,L1,A1 sub;
     class Dlist,Flist,Llist,Alist sub;
+```
